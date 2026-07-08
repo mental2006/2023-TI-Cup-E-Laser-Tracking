@@ -1,0 +1,32 @@
+# Keil / MDK build outputs
+**/MDK-ARM/build/
+**/MDK-ARM/2022/
+**/MDK-ARM/*.o
+**/MDK-ARM/*.d
+**/MDK-ARM/*.crf
+**/MDK-ARM/*.axf
+**/MDK-ARM/*.hex
+**/MDK-ARM/*.map
+**/MDK-ARM/*.lnp
+**/MDK-ARM/*.lst
+**/MDK-ARM/*.htm
+**/MDK-ARM/*.build_log.htm
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/JLinkLog.txt
+**/MDK-ARM/JLinkSettings.ini
+**/MDK-ARM/codex_build.log
+
+# Python / CanMV temporary files
+__pycache__/
+*.pyc
+
+# IDE and local metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large board/vendor artifacts that are not source code
+micropython
+*.bin
+
